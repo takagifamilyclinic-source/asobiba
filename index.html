@@ -3,7 +3,7 @@
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>横手市 冬休みのこどもの室内あそび場 予約｜こども食堂ほほえみ</title>
-    <meta property="og:title" content="横手市 冬休みのこどもの室内あそび場 予約｜こども食堂ほほえみ" /><meta name="description" content="横手市の冬休みイベント。こどもの室内あそび場を12月28日（月）・29日（火）に開催します。大型遊具や電動バイク、ブロックなど、おもちゃがたくさん。無料・予約制（抽選）です。" /><meta property="og:description" content="横手市の冬休みイベント。こどもの室内あそび場を12月28日（月）・29日（火）に開催します。大型遊具や電動バイク、ブロックなど、おもちゃがたくさん。無料・予約制（抽選）です。" />
+    <meta property="og:title" content="横手市 冬休みのこどもの室内あそび場 予約｜こども食堂ほほえみ" /><meta name="description" content="横手市の冬休みイベント。こどもの室内あそび場を12月28日（月）・29日（火）に開催します。大型遊具や電動バイク、ブロックなど、おもちゃがたくさん。無料・予約制。追加のお申し込みを先着で受け付けています。" /><meta property="og:description" content="横手市の冬休みイベント。こどもの室内あそび場を12月28日（月）・29日（火）に開催します。大型遊具や電動バイク、ブロックなど、おもちゃがたくさん。無料・予約制。追加のお申し込みを先着で受け付けています。" />
     <meta charset="utf-8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
@@ -558,7 +558,7 @@
         var w = st.window;
         var lottery = w.state === 'lottery';
         $('evWindow').textContent = lottery ? '抽選の応募を受付中（' + w.draw + '締切）\n各回' + st.capacity + '組。締切後に抽選し、結果をメールでお送りします。'
-          : w.state === 'open' ? '抽選は終わりました。\n空いている回は先着で受付中\n（' + w.closes + 'まで）'
+          : w.state === 'open' ? '追加募集を先着順で受付中\n（' + w.closes + 'まで）'
           : w.state === 'before' ? '応募は ' + w.opens + ' からです（抽選）' : '受付は締め切りました';
         $('evPlace').textContent = (st.event.multi ? 'お申し込みは、2日間を合わせて1家族1回です。\n' : '') +
           '場所は、予約が確定した方にメールでお知らせします。\n感染対策のため、屋内でのお食事の提供はありません。遊び場の提供だけです。';
